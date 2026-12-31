@@ -53,7 +53,7 @@ NATIJA: hammasi mos. To'liq jadvallar: check\jadvallar.md
 
 To‘liq jadvallar `check/jadvallar.md` fayliga yoziladi. Tekshiruv oddiy kompyuterda, grafik protsessorsiz 6–9 daqiqa davom etadi. Qisqa tekshiruv (faqat asosiy modellar, 2–3 daqiqa): `python verify.py --fast`.
 
-Natija protsessor turiga, oqimlar soniga va kutubxona versiyasiga bog‘liq emas: saqlangan modellar ikkilangan aniqlikda (float64) va har doim bir xil tartibda ishga tushiriladi. Sinab ko‘rilgan muhitlar: Windows 11, Python 3.12, PyTorch 2.5.1 va 2.16.0, NumPy 2.2.4 va 2.6.0, 1–4 ta oqim, protsessorning AVX-512, AVX2 va SSE4.2 rejimlari.
+Natija protsessor turiga, oqimlar soniga va kutubxona versiyasiga bog‘liq emas: saqlangan modellar ikkilangan aniqlikda (float64) va har doim bir xil tartibda ishga tushiriladi. Sinab ko‘rilgan muhitlar: Windows 11, Windows Server 2025, Ubuntu 26.04 va macOS 26 (Apple protsessori); Python 3.12 va 3.14; PyTorch 2.5.1 va 2.16.0; NumPy 2.2.4 va 2.6.0; 1–4 ta oqim; x86-64 protsessorning AVX-512, AVX2 va SSE4.2 rejimlari.
 
 **Hech narsa o‘rnatmasdan tekshirish.** Yuqoridagi *Open in Colab* tugmasi shu buyruqni brauzerda, Google serverida bajaradi (Google akkaunti kerak): sahifa ochilgach, **Runtime → Run all** ni tanlang. *Natijalarni tekshirish* belgisi esa shu buyruqning GitHub serverlaridagi oxirgi natijasini ko‘rsatadi (Windows, Linux va macOS).
 
