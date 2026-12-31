@@ -1,0 +1,14 @@
+1-model, independent, no_cse_feats_s29, variant no_cse_feats
+o'qitish misollari 25569 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.6038, dev aniqlik 86.75 (26 s)
+davr  2: loss 0.2307, dev aniqlik 90.36 (54 s)
+davr  3: loss 0.1397, dev aniqlik 92.17 (79 s)
+davr  4: loss 0.1009, dev aniqlik 90.96 (106 s)
+davr  5: loss 0.0762, dev aniqlik 91.27 (131 s)
+davr  6: loss 0.0602, dev aniqlik 90.96 (182 s)
+davr  7: loss 0.0519, dev aniqlik 92.17 (240 s)
+davr  8: loss 0.0451, dev aniqlik 92.17 (299 s)
+davr  9: loss 0.0411, dev aniqlik 90.06 (365 s)
+davr 10: loss 0.0403, dev aniqlik 91.57 (432 s)
+davr 11: loss 0.0383, dev aniqlik 91.57 (501 s)
+davr 12: loss 0.0365, dev aniqlik 91.87 (557 s)

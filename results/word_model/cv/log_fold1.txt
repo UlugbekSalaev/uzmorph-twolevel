@@ -1,0 +1,14 @@
+1-model, cv, fold1, variant main
+o'qitish misollari 43749 (sintetik 10749, real 6628 x 5), dev 296
+davr  1: loss 0.3279, dev aniqlik 90.54 (312 s)
+davr  2: loss 0.1532, dev aniqlik 91.55 (501 s)
+davr  3: loss 0.0933, dev aniqlik 92.57 (805 s)
+davr  4: loss 0.0648, dev aniqlik 92.57 (1129 s)
+davr  5: loss 0.0542, dev aniqlik 92.91 (1346 s)
+davr  6: loss 0.0453, dev aniqlik 94.26 (1508 s)
+davr  7: loss 0.0404, dev aniqlik 93.58 (1596 s)
+davr  8: loss 0.0378, dev aniqlik 92.91 (1808 s)
+davr  9: loss 0.0356, dev aniqlik 94.93 (1997 s)
+davr 10: loss 0.0337, dev aniqlik 94.59 (2189 s)
+davr 11: loss 0.0336, dev aniqlik 94.26 (2347 s)
+davr 12: loss 0.0315, dev aniqlik 93.92 (2501 s)

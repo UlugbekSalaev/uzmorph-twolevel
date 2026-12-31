@@ -1,0 +1,452 @@
+{
+ "cse_entries": 1444,
+ "surface_strings": 2780,
+ "max_entries_per_surface": 3,
+ "max_ending_length": 18,
+ "lexicon": 89815,
+ "sets": {
+  "UT": {
+   "n": 3924,
+   "mean_word_length": 7.56855249745158,
+   "mean_candidates": 3.040519877675841,
+   "max_candidates": 10,
+   "generation_ms_per_word": 0.02809128630051919,
+   "errors": {
+    "correct": 89.88277268093782,
+    "over_stripping": 6.574923547400612,
+    "under_stripping": 2.0897043832823647,
+    "not_in_cse": 1.3761467889908257,
+    "restoration": 0.0764525993883792
+   },
+   "cse_gaps": [
+    [
+     "a",
+     5
+    ],
+    [
+     "r",
+     3
+    ],
+    [
+     "gim",
+     2
+    ],
+    [
+     "ligini",
+     2
+    ],
+    [
+     "u",
+     2
+    ],
+    [
+     "ligicha",
+     1
+    ],
+    [
+     "si",
+     1
+    ],
+    [
+     "nuvchi",
+     1
+    ],
+    [
+     "moqdamiz",
+     1
+    ],
+    [
+     "ishmoqda",
+     1
+    ]
+   ]
+  },
+  "TueCL": {
+   "n": 559,
+   "mean_word_length": 6.797853309481217,
+   "mean_candidates": 3.041144901610018,
+   "max_candidates": 11,
+   "generation_ms_per_word": 0.0251960242583628,
+   "errors": {
+    "correct": 89.98211091234347,
+    "over_stripping": 2.862254025044723,
+    "under_stripping": 5.008944543828265,
+    "not_in_cse": 2.146690518783542
+   },
+   "cse_gaps": [
+    [
+     "a",
+     2
+    ],
+    [
+     "na",
+     1
+    ],
+    [
+     "tirishimiz",
+     1
+    ],
+    [
+     "daginiki",
+     1
+    ],
+    [
+     "guniga",
+     1
+    ],
+    [
+     "damikan",
+     1
+    ],
+    [
+     "nikining",
+     1
+    ],
+    [
+     "tishdi",
+     1
+    ],
+    [
+     "r",
+     1
+    ],
+    [
+     "ki",
+     1
+    ]
+   ]
+  },
+  "UzUDT": {
+   "n": 1311,
+   "mean_word_length": 7.250953470633105,
+   "mean_candidates": 3.2730739893211287,
+   "max_candidates": 9,
+   "generation_ms_per_word": 0.027039140167352718,
+   "errors": {
+    "correct": 88.78718535469108,
+    "under_stripping": 2.288329519450801,
+    "over_stripping": 5.5682684973302825,
+    "not_in_cse": 3.051106025934401,
+    "restoration": 0.30511060259344014
+   },
+   "cse_gaps": [
+    [
+     "a",
+     3
+    ],
+    [
+     "inimu",
+     2
+    ],
+    [
+     "inimi",
+     2
+    ],
+    [
+     "imu",
+     2
+    ],
+    [
+     "mabdi",
+     2
+    ],
+    [
+     "sidagilarga",
+     1
+    ],
+    [
+     "arman",
+     1
+    ],
+    [
+     "ub",
+     1
+    ],
+    [
+     "qizib",
+     1
+    ],
+    [
+     "y",
+     1
+    ]
+   ]
+  },
+  "UniMorph_noun": {
+   "n": 1260,
+   "mean_word_length": 11.514285714285714,
+   "mean_candidates": 4.997619047619048,
+   "max_candidates": 10,
+   "generation_ms_per_word": 0.06421615207006061,
+   "errors": {
+    "correct": 93.25396825396825,
+    "under_stripping": 1.9047619047619047,
+    "not_in_cse": 3.888888888888889,
+    "over_stripping": 0.9523809523809523
+   },
+   "cse_gaps": [
+    [
+     "laringning",
+     7
+    ],
+    [
+     "iga",
+     2
+    ],
+    [
+     "idan",
+     2
+    ],
+    [
+     "ini",
+     2
+    ],
+    [
+     "ining",
+     2
+    ],
+    [
+     "ida",
+     2
+    ],
+    [
+     "i",
+     2
+    ],
+    [
+     "imizni",
+     1
+    ],
+    [
+     "imda",
+     1
+    ],
+    [
+     "imning",
+     1
+    ]
+   ]
+  },
+  "UniMorph_verb": {
+   "n": 8582,
+   "mean_word_length": 10.676299230948496,
+   "mean_candidates": 4.1687252388720575,
+   "max_candidates": 11,
+   "generation_ms_per_word": 0.052568963067955526,
+   "errors": {
+    "correct": 81.1815427639245,
+    "not_in_cse": 6.921463528315078,
+    "over_stripping": 8.576089489629457,
+    "under_stripping": 3.2626427406199023,
+    "restoration": 0.05826147751106968
+   },
+   "cse_gaps": [
+    [
+     "asizlar",
+     194
+    ],
+    [
+     "yaptilar",
+     167
+    ],
+    [
+     "gansizlar",
+     54
+    ],
+    [
+     "yapsizlar",
+     53
+    ],
+    [
+     "ay",
+     41
+    ],
+    [
+     "ysizlar",
+     36
+    ],
+    [
+     "y",
+     11
+    ],
+    [
+     "kansizlar",
+     5
+    ],
+    [
+     "anmiz",
+     5
+    ],
+    [
+     "qansizlar",
+     3
+    ]
+   ]
+  }
+ },
+ "examples": {
+  "kitoblarimizdan": {
+   "candidates": [
+    {
+     "stem": "kitoblarimizdan",
+     "ending": "",
+     "restoration": 0
+    },
+    {
+     "stem": "kitob",
+     "ending": "larimizdan",
+     "restoration": 0
+    },
+    {
+     "stem": "kitoblar",
+     "ending": "(i)mizdan",
+     "restoration": 0
+    },
+    {
+     "stem": "kitoblari",
+     "ending": "(i)mizdan",
+     "restoration": 0
+    },
+    {
+     "stem": "kitoblarimiz",
+     "ending": "dan",
+     "restoration": 0
+    },
+    {
+     "stem": "kitoblarimiz",
+     "ending": "dan",
+     "restoration": 0
+    }
+   ],
+   "chosen": {
+    "stem": "kitob",
+    "ending": "larimizdan"
+   }
+  },
+  "yuragi": {
+   "candidates": [
+    {
+     "stem": "yuragi",
+     "ending": "",
+     "restoration": 0
+    },
+    {
+     "stem": "yurag",
+     "ending": "(S)i",
+     "restoration": 0
+    },
+    {
+     "stem": "yurak",
+     "ending": "(S)i",
+     "restoration": 1
+    }
+   ],
+   "chosen": {
+    "stem": "yurak",
+    "ending": "(S)i"
+   }
+  },
+  "burni": {
+   "candidates": [
+    {
+     "stem": "burni",
+     "ending": "",
+     "restoration": 0
+    },
+    {
+     "stem": "bur",
+     "ending": "ni",
+     "restoration": 0
+    },
+    {
+     "stem": "burn",
+     "ending": "(S)i",
+     "restoration": 0
+    },
+    {
+     "stem": "burun",
+     "ending": "(S)i",
+     "restoration": 3
+    }
+   ],
+   "chosen": {
+    "stem": "bur",
+    "ending": "ni"
+   }
+  },
+  "o'qituvchilarga": {
+   "candidates": [
+    {
+     "stem": "o'qituvchilarga",
+     "ending": "",
+     "restoration": 0
+    },
+    {
+     "stem": "o'qituvchi",
+     "ending": "larga",
+     "restoration": 0
+    },
+    {
+     "stem": "o'qituvchilar",
+     "ending": "Ga",
+     "restoration": 0
+    }
+   ],
+   "chosen": {
+    "stem": "o'qituvchi",
+    "ending": "larga"
+   }
+  },
+  "keldim": {
+   "candidates": [
+    {
+     "stem": "keldim",
+     "ending": "",
+     "restoration": 0
+    },
+    {
+     "stem": "kel",
+     "ending": "dim",
+     "restoration": 0
+    },
+    {
+     "stem": "keld",
+     "ending": "(i)m",
+     "restoration": 0
+    },
+    {
+     "stem": "keldi",
+     "ending": "(i)m",
+     "restoration": 0
+    }
+   ],
+   "chosen": {
+    "stem": "kel",
+    "ending": "dim"
+   }
+  },
+  "olma": {
+   "candidates": [
+    {
+     "stem": "olma",
+     "ending": "",
+     "restoration": 0
+    },
+    {
+     "stem": "ol",
+     "ending": "ma",
+     "restoration": 0
+    },
+    {
+     "stem": "ol",
+     "ending": "ma",
+     "restoration": 0
+    }
+   ],
+   "chosen": {
+    "stem": "olma",
+    "ending": ""
+   }
+  }
+ }
+}

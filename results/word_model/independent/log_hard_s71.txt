@@ -1,0 +1,14 @@
+1-model, independent, hard_s71, variant hard
+o'qitish misollari 24729 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.2777, dev aniqlik 86.45 (141 s)
+davr  2: loss 0.1209, dev aniqlik 88.25 (292 s)
+davr  3: loss 0.0840, dev aniqlik 88.55 (416 s)
+davr  4: loss 0.0680, dev aniqlik 86.75 (537 s)
+davr  5: loss 0.0469, dev aniqlik 87.05 (657 s)
+davr  6: loss 0.0390, dev aniqlik 87.65 (770 s)
+davr  7: loss 0.0371, dev aniqlik 86.45 (836 s)
+davr  8: loss 0.0319, dev aniqlik 86.75 (895 s)
+davr  9: loss 0.0295, dev aniqlik 87.35 (965 s)
+davr 10: loss 0.0257, dev aniqlik 87.05 (1023 s)
+davr 11: loss 0.0239, dev aniqlik 87.05 (1081 s)
+davr 12: loss 0.0245, dev aniqlik 87.05 (1144 s)

@@ -1,0 +1,14 @@
+1-model, independent, unconstrained_s29, variant unconstrained
+o'qitish misollari 25107 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.5999, dev aniqlik 87.35 (28 s)
+davr  2: loss 0.2219, dev aniqlik 90.36 (62 s)
+davr  3: loss 0.1307, dev aniqlik 89.46 (96 s)
+davr  4: loss 0.0883, dev aniqlik 90.36 (128 s)
+davr  5: loss 0.0617, dev aniqlik 90.36 (162 s)
+davr  6: loss 0.0485, dev aniqlik 91.57 (200 s)
+davr  7: loss 0.0371, dev aniqlik 90.96 (231 s)
+davr  8: loss 0.0314, dev aniqlik 91.27 (263 s)
+davr  9: loss 0.0282, dev aniqlik 90.06 (299 s)
+davr 10: loss 0.0304, dev aniqlik 89.46 (332 s)
+davr 11: loss 0.0237, dev aniqlik 90.36 (370 s)
+davr 12: loss 0.0239, dev aniqlik 89.46 (402 s)

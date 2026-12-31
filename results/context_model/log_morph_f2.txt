@@ -1,0 +1,19 @@
+2-model, qism 2, variant morph
+nomzodlar 3 s da tuzildi; o'qitish so'zlarining 88.7% ida to'g'ri tahlil nomzodlar orasida; parametrlar 1174026
+davr  0 (so'z darajasidagi qaror): dev strict 74.46
+davr  1: loss 73.34, dev strict 73.75 (9 s)
+davr  2: loss 36.26, dev strict 74.82 (8 s)
+davr  3: loss 33.44, dev strict 68.39 (9 s)
+davr  4: loss 31.04, dev strict 71.96 (8 s)
+davr  5: loss 29.78, dev strict 74.82 (7 s)
+davr  6: loss 28.51, dev strict 74.46 (9 s)
+davr  7: loss 29.32, dev strict 74.29 (10 s)
+davr  8: loss 26.36, dev strict 75.71 (9 s)
+davr  9: loss 27.71, dev strict 66.07 (8 s)
+davr 10: loss 30.06, dev strict 74.64 (9 s)
+davr 11: loss 25.29, dev strict 72.68 (8 s)
+davr 12: loss 23.37, dev strict 75.36 (9 s)
+davr 13: loss 22.78, dev strict 70.89 (9 s)
+davr 14: loss 22.64, dev strict 71.25 (8 s)
+davr 15: loss 23.04, dev strict 74.29 (7 s)
+davr 16: loss 23.27, dev strict 71.43 (8 s)

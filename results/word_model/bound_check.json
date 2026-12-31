@@ -1,0 +1,202 @@
+[
+ {
+  "seed": 17,
+  "test": "UT",
+  "acc_free": 87.71661569826708,
+  "acc_cse": 88.50662589194698,
+  "rho": 3.5932721712538225,
+  "holds": true
+ },
+ {
+  "seed": 17,
+  "test": "TueCL",
+  "acc_free": 89.26654740608228,
+  "acc_cse": 88.9087656529517,
+  "rho": 3.3989266547406083,
+  "holds": true
+ },
+ {
+  "seed": 17,
+  "test": "UzUDT",
+  "acc_free": 88.32951945080092,
+  "acc_cse": 86.34630053394355,
+  "rho": 5.720823798627003,
+  "holds": true
+ },
+ {
+  "seed": 17,
+  "test": "UniMorph_noun",
+  "acc_free": 94.04761904761905,
+  "acc_cse": 85.55555555555556,
+  "rho": 11.190476190476192,
+  "holds": true
+ },
+ {
+  "seed": 17,
+  "test": "UniMorph_verb",
+  "acc_free": 77.39454672570496,
+  "acc_cse": 71.3237007690515,
+  "rho": 14.577021673269632,
+  "holds": true
+ },
+ {
+  "seed": 29,
+  "test": "UT",
+  "acc_free": 87.3598369011213,
+  "acc_cse": 88.02242609582059,
+  "rho": 3.5932721712538225,
+  "holds": true
+ },
+ {
+  "seed": 29,
+  "test": "TueCL",
+  "acc_free": 89.08765652951699,
+  "acc_cse": 90.16100178890876,
+  "rho": 3.3989266547406083,
+  "holds": true
+ },
+ {
+  "seed": 29,
+  "test": "UzUDT",
+  "acc_free": 89.16857360793287,
+  "acc_cse": 86.65141113653699,
+  "rho": 5.720823798627003,
+  "holds": true
+ },
+ {
+  "seed": 29,
+  "test": "UniMorph_noun",
+  "acc_free": 92.93650793650794,
+  "acc_cse": 84.44444444444444,
+  "rho": 11.190476190476192,
+  "holds": true
+ },
+ {
+  "seed": 29,
+  "test": "UniMorph_verb",
+  "acc_free": 78.87438825448613,
+  "acc_cse": 71.47518061058028,
+  "rho": 14.577021673269632,
+  "holds": true
+ },
+ {
+  "seed": 43,
+  "test": "UT",
+  "acc_free": 88.09887869520897,
+  "acc_cse": 89.22018348623854,
+  "rho": 3.5932721712538225,
+  "holds": true
+ },
+ {
+  "seed": 43,
+  "test": "TueCL",
+  "acc_free": 91.23434704830053,
+  "acc_cse": 92.12880143112702,
+  "rho": 3.3989266547406083,
+  "holds": true
+ },
+ {
+  "seed": 43,
+  "test": "UzUDT",
+  "acc_free": 89.54996186117468,
+  "acc_cse": 87.49046529366895,
+  "rho": 5.720823798627003,
+  "holds": true
+ },
+ {
+  "seed": 43,
+  "test": "UniMorph_noun",
+  "acc_free": 93.25396825396825,
+  "acc_cse": 85.15873015873015,
+  "rho": 11.190476190476192,
+  "holds": true
+ },
+ {
+  "seed": 43,
+  "test": "UniMorph_verb",
+  "acc_free": 82.95269168026101,
+  "acc_cse": 76.24096947098579,
+  "rho": 14.577021673269632,
+  "holds": true
+ },
+ {
+  "seed": 71,
+  "test": "UT",
+  "acc_free": 87.18144750254841,
+  "acc_cse": 88.35372069317023,
+  "rho": 3.5932721712538225,
+  "holds": true
+ },
+ {
+  "seed": 71,
+  "test": "TueCL",
+  "acc_free": 91.41323792486583,
+  "acc_cse": 91.05545617173524,
+  "rho": 3.3989266547406083,
+  "holds": true
+ },
+ {
+  "seed": 71,
+  "test": "UzUDT",
+  "acc_free": 88.10068649885584,
+  "acc_cse": 85.5072463768116,
+  "rho": 5.720823798627003,
+  "holds": true
+ },
+ {
+  "seed": 71,
+  "test": "UniMorph_noun",
+  "acc_free": 89.92063492063492,
+  "acc_cse": 85.39682539682539,
+  "rho": 11.190476190476192,
+  "holds": true
+ },
+ {
+  "seed": 71,
+  "test": "UniMorph_verb",
+  "acc_free": 83.05756233978093,
+  "acc_cse": 75.29713353530646,
+  "rho": 14.577021673269632,
+  "holds": true
+ },
+ {
+  "seed": 97,
+  "test": "UT",
+  "acc_free": 87.33435270132517,
+  "acc_cse": 87.94597349643222,
+  "rho": 3.5932721712538225,
+  "holds": true
+ },
+ {
+  "seed": 97,
+  "test": "TueCL",
+  "acc_free": 91.23434704830053,
+  "acc_cse": 91.41323792486583,
+  "rho": 3.3989266547406083,
+  "holds": true
+ },
+ {
+  "seed": 97,
+  "test": "UzUDT",
+  "acc_free": 88.63463005339436,
+  "acc_cse": 86.80396643783371,
+  "rho": 5.720823798627003,
+  "holds": true
+ },
+ {
+  "seed": 97,
+  "test": "UniMorph_noun",
+  "acc_free": 93.80952380952381,
+  "acc_cse": 85.79365079365078,
+  "rho": 11.190476190476192,
+  "holds": true
+ },
+ {
+  "seed": 97,
+  "test": "UniMorph_verb",
+  "acc_free": 81.8457236075507,
+  "acc_cse": 74.08529480307621,
+  "rho": 14.577021673269632,
+  "holds": true
+ }
+]

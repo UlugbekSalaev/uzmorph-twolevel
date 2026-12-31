@@ -1,0 +1,172 @@
+{
+ "treebanks": {
+  "UT": {
+   "sentences": 500,
+   "tokens": 5930,
+   "content_words": 3924,
+   "nouns_without_case": 2.369888475836431,
+   "verbs_without_features": 2.43161094224924
+  },
+  "TueCL": {
+   "sentences": 148,
+   "tokens": 939,
+   "content_words": 559,
+   "nouns_without_case": 0.0,
+   "verbs_without_features": 5.970149253731344
+  },
+  "UzUDT_train": {
+   "sentences": 483,
+   "tokens": 5442,
+   "content_words": 3321,
+   "nouns_without_case": 30.365044247787612,
+   "verbs_without_features": 42.0503909643788
+  },
+  "UzUDT_test": {
+   "sentences": 201,
+   "tokens": 2140,
+   "content_words": 1311,
+   "nouns_without_case": 22.56267409470752,
+   "verbs_without_features": 37.78801843317972
+  }
+ },
+ "etalon": {
+  "sentences": 648,
+  "tokens": 6869,
+  "upos": {
+   "NOUN": 2366,
+   "VERB": 1188,
+   "PUNCT": 1053,
+   "ADJ": 539,
+   "PROPN": 397,
+   "PRON": 244,
+   "ADV": 242,
+   "NUM": 219,
+   "ADP": 197,
+   "AUX": 125,
+   "CCONJ": 121,
+   "DET": 112,
+   "PART": 40,
+   "SCONJ": 11,
+   "X": 7,
+   "INTJ": 7,
+   "SYM": 1
+  },
+  "values": {
+   "Case": {
+    "Nom": 1760,
+    "Loc": 320,
+    "Dat": 314,
+    "Acc": 268,
+    "Gen": 240,
+    "Abl": 115
+   },
+   "Number": {
+    "Sing": 2632,
+    "Plur": 536
+   },
+   "Person": {
+    "3": 575,
+    "1": 87,
+    "2": 36
+   },
+   "Tense": {
+    "Past": 409,
+    "Pres": 164,
+    "Fut": 68
+   },
+   "Mood": {
+    "Ind": 526,
+    "Int": 27,
+    "Cnd": 20,
+    "Imp": 12,
+    "Pot": 2,
+    "Opt": 1,
+    "Irr": 1
+   },
+   "VerbForm": {
+    "Fin": 504,
+    "Conv": 218,
+    "Part": 161,
+    "Vnoun": 155,
+    "Inf": 4
+   },
+   "Voice": {
+    "Pass": 104,
+    "Cau": 2
+   },
+   "Polarity": {
+    "Neg": 89
+   },
+   "Aspect": {
+    "Prog": 53
+   },
+   "Poss": {
+    "Yes": 263
+   },
+   "PronType": {
+    "Prs": 146,
+    "Dem": 110,
+    "Int": 39,
+    "Tot": 27,
+    "Neg": 8,
+    "Ind": 5,
+    "Rel": 2,
+    "Rcp": 1
+   },
+   "NumType": {
+    "Card": 203,
+    "Ord": 6,
+    "Range": 4,
+    "Sets": 2,
+    "Frac": 1
+   },
+   "Degree": {
+    "Cmp": 8
+   }
+  },
+  "domain_sizes": {
+   "Case": 7,
+   "Number": 3,
+   "Person": 4,
+   "Tense": 4,
+   "Mood": 8,
+   "VerbForm": 6,
+   "Voice": 3,
+   "Polarity": 2,
+   "Aspect": 2,
+   "Poss": 2,
+   "PronType": 9,
+   "NumType": 6,
+   "Degree": 2
+  },
+  "sum_domain_sizes": 58,
+  "Z": 710664192,
+  "Z_R": 169171,
+  "Z_R_by_upos": {
+   "VERB": 165888,
+   "AUX": 1728,
+   "PRON": 1344,
+   "ADV": 64,
+   "PROPN": 42,
+   "NOUN": 42,
+   "ADJ": 32,
+   "NUM": 18,
+   "DET": 5,
+   "ADP": 1,
+   "PUNCT": 1,
+   "PART": 1,
+   "CCONJ": 1,
+   "X": 1,
+   "SCONJ": 1,
+   "SYM": 1,
+   "INTJ": 1
+  },
+  "observed_bundles": 366,
+  "Z_R_share": 0.02380463261050305
+ },
+ "auxiliary": {
+  "sentences": 14859,
+  "tokens": 112648,
+  "old_annotation_content_without_features": 80.97285303193149
+ }
+}

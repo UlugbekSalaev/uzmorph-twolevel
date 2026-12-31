@@ -1,0 +1,3 @@
+2-model, qism 2, variant prior
+nomzodlar 4 s da tuzildi; o'qitish so'zlarining 88.7% ida to'g'ri tahlil nomzodlar orasida; parametrlar 943616
+davr  0 (so'z darajasidagi qaror): dev strict 74.46

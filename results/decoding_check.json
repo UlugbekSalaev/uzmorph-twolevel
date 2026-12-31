@@ -1,0 +1,15 @@
+{
+ "random": {
+  "problems": 3000,
+  "max_abs_difference": 0.0
+ },
+ "etalon": {
+  "upos": 17,
+  "sum_domain_sizes": 58,
+  "Z_R": 169171,
+  "distributions": 20,
+  "max_abs_difference": 0.0,
+  "seconds": 17.992025136947632
+ },
+ "tokens_per_second": 158914.88023521032
+}

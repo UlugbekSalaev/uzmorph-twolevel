@@ -1,0 +1,14 @@
+2-model, qism 3, variant gate
+nomzodlar 1 s da tuzildi; o'qitish so'zlarining 89.4% ida to'g'ri tahlil nomzodlar orasida; parametrlar 1171915
+davr  0 (so'z darajasidagi qaror): dev strict 76.47
+davr  1: loss 24.25, dev strict 79.41 (5 s)
+davr  2: loss 21.29, dev strict 77.94 (4 s)
+davr  3: loss 20.31, dev strict 79.78 (4 s)
+davr  4: loss 19.41, dev strict 77.57 (4 s)
+davr  5: loss 19.85, dev strict 77.39 (4 s)
+davr  6: loss 18.31, dev strict 79.41 (4 s)
+davr  7: loss 18.30, dev strict 79.04 (4 s)
+davr  8: loss 17.59, dev strict 77.21 (4 s)
+davr  9: loss 17.40, dev strict 78.86 (4 s)
+davr 10: loss 16.39, dev strict 78.86 (4 s)
+davr 11: loss 16.01, dev strict 79.04 (4 s)

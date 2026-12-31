@@ -1,0 +1,41 @@
+kitoblarimizdan: 6 ta nomzod
+   kitoblarimizdan + -   zanjir: -   o'zak: kitoblarimizdan
+   kitob + larimizdan   zanjir: larimizdan   o'zak: kitob  <- tanlandi
+   kitoblar + imizdan   zanjir: (i)mizdan   o'zak: kitoblar
+   kitoblari + mizdan   zanjir: (i)mizdan   o'zak: kitoblari
+   kitoblarimiz + dan   zanjir: dan   o'zak: kitoblarimiz
+   kitoblarimiz + dan   zanjir: dan   o'zak: kitoblarimiz
+
+yuragi: 3 ta nomzod
+   yuragi + -   zanjir: -   o'zak: yuragi
+   yurag + i   zanjir: (S)i   o'zak: yurag
+   yurag + i   zanjir: (S)i (g -> k)   o'zak: yurak  <- tanlandi
+
+burni: 4 ta nomzod
+   burni + -   zanjir: -   o'zak: burni
+   bur + ni   zanjir: ni   o'zak: bur
+   burn + i   zanjir: (S)i   o'zak: burn
+   burn + i   zanjir: (S)i (unli tiklandi)   o'zak: burun  <- tanlandi
+
+olma: 3 ta nomzod
+   olma + -   zanjir: -   o'zak: olma  <- tanlandi
+   ol + ma   zanjir: ma   o'zak: ol
+   ol + ma   zanjir: ma   o'zak: ol
+
+o'qituvchilarga: 3 ta nomzod
+   o'qituvchilarga + -   zanjir: -   o'zak: o'qituvchilarga
+   o'qituvchi + larga   zanjir: larga   o'zak: o'qituvchi  <- tanlandi
+   o'qituvchilar + ga   zanjir: Ga   o'zak: o'qituvchilar
+
+keldim: 4 ta nomzod
+   keldim + -   zanjir: -   o'zak: keldim
+   kel + dim   zanjir: dim   o'zak: kel  <- tanlandi
+   keld + im   zanjir: (i)m   o'zak: keld
+   keldi + m   zanjir: (i)m   o'zak: keldi
+
+qurilmoqda: 5 ta nomzod
+   qurilmoqda + -   zanjir: -   o'zak: qurilmoqda
+   qur + ilmoqda   zanjir: (i)lmoqda   o'zak: qur  <- tanlandi
+   quri + lmoqda   zanjir: (i)lmoqda   o'zak: quri
+   quril + moqda   zanjir: moqda   o'zak: quril
+   qurilmoq + da   zanjir: da   o'zak: qurilmoq

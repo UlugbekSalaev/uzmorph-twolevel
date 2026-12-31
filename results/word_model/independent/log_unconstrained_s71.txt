@@ -1,0 +1,14 @@
+1-model, independent, unconstrained_s71, variant unconstrained
+o'qitish misollari 25102 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.5896, dev aniqlik 86.45 (32 s)
+davr  2: loss 0.2116, dev aniqlik 90.06 (67 s)
+davr  3: loss 0.1226, dev aniqlik 92.17 (99 s)
+davr  4: loss 0.0855, dev aniqlik 90.66 (135 s)
+davr  5: loss 0.0579, dev aniqlik 89.76 (173 s)
+davr  6: loss 0.0461, dev aniqlik 90.66 (203 s)
+davr  7: loss 0.0433, dev aniqlik 90.06 (236 s)
+davr  8: loss 0.0321, dev aniqlik 91.27 (271 s)
+davr  9: loss 0.0264, dev aniqlik 89.46 (305 s)
+davr 10: loss 0.0220, dev aniqlik 90.96 (341 s)
+davr 11: loss 0.0240, dev aniqlik 90.06 (372 s)
+davr 12: loss 0.0261, dev aniqlik 91.27 (407 s)

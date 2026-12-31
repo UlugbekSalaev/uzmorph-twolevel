@@ -1,0 +1,14 @@
+1-model, independent, no_restore_s29, variant no_restore
+o'qitish misollari 25107 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.3624, dev aniqlik 87.35 (34 s)
+davr  2: loss 0.1737, dev aniqlik 88.55 (66 s)
+davr  3: loss 0.1107, dev aniqlik 87.65 (104 s)
+davr  4: loss 0.0752, dev aniqlik 87.35 (138 s)
+davr  5: loss 0.0564, dev aniqlik 87.65 (169 s)
+davr  6: loss 0.0438, dev aniqlik 88.55 (205 s)
+davr  7: loss 0.0378, dev aniqlik 89.76 (238 s)
+davr  8: loss 0.0314, dev aniqlik 90.66 (273 s)
+davr  9: loss 0.0303, dev aniqlik 90.66 (308 s)
+davr 10: loss 0.0287, dev aniqlik 91.57 (343 s)
+davr 11: loss 0.0242, dev aniqlik 90.36 (384 s)
+davr 12: loss 0.0266, dev aniqlik 89.76 (417 s)

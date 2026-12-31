@@ -1,0 +1,14 @@
+1-model, independent, synthetic_only_s43, variant synthetic_only
+o'qitish misollari 10749 (sintetik 10749, real 0 x 5), dev 332
+davr  1: loss 0.3086, dev aniqlik 72.89 (18 s)
+davr  2: loss 0.1353, dev aniqlik 71.08 (39 s)
+davr  3: loss 0.0980, dev aniqlik 73.49 (51 s)
+davr  4: loss 0.0736, dev aniqlik 61.14 (71 s)
+davr  5: loss 0.0656, dev aniqlik 68.98 (89 s)
+davr  6: loss 0.0509, dev aniqlik 71.69 (103 s)
+davr  7: loss 0.0399, dev aniqlik 67.17 (120 s)
+davr  8: loss 0.0260, dev aniqlik 66.87 (139 s)
+davr  9: loss 0.0280, dev aniqlik 64.76 (152 s)
+davr 10: loss 0.0213, dev aniqlik 69.88 (169 s)
+davr 11: loss 0.0213, dev aniqlik 70.18 (184 s)
+davr 12: loss 0.0130, dev aniqlik 70.78 (199 s)

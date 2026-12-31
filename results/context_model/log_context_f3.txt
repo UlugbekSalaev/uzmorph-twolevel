@@ -1,0 +1,18 @@
+2-model, qism 3, variant context
+nomzodlar 1 s da tuzildi; o'qitish so'zlarining 89.4% ida to'g'ri tahlil nomzodlar orasida; parametrlar 940992
+davr  0 (so'z darajasidagi qaror): dev strict 76.47
+davr  1: loss 23.95, dev strict 79.78 (4 s)
+davr  2: loss 20.90, dev strict 77.39 (3 s)
+davr  3: loss 20.32, dev strict 79.04 (3 s)
+davr  4: loss 19.47, dev strict 76.84 (3 s)
+davr  5: loss 20.03, dev strict 79.23 (3 s)
+davr  6: loss 18.16, dev strict 79.04 (3 s)
+davr  7: loss 17.76, dev strict 79.96 (3 s)
+davr  8: loss 17.46, dev strict 77.57 (3 s)
+davr  9: loss 17.22, dev strict 79.04 (3 s)
+davr 10: loss 16.58, dev strict 79.60 (3 s)
+davr 11: loss 15.55, dev strict 79.60 (3 s)
+davr 12: loss 16.83, dev strict 79.60 (3 s)
+davr 13: loss 15.44, dev strict 79.23 (3 s)
+davr 14: loss 14.83, dev strict 77.39 (3 s)
+davr 15: loss 14.68, dev strict 79.04 (3 s)

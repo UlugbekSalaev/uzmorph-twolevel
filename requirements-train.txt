@@ -1,0 +1,11 @@
+# barcha tajribalarni boshidan bajarish va mavjud dasturlarni qayta ishga tushirish uchun (verify.py --tools);
+# dissertatsiyadagi modellar shu versiyalarda o'qitilgan, Python 3.12
+torch==2.5.1
+numpy==2.2.4
+matplotlib==3.10.0
+UzMorphAnalyser==0.0.19
+uzmorph==1.2.2
+uzbek_morph==1.0.0
+UzbekStemmer==0.2.6
+lxml==5.2.1
+nltk==3.9.1

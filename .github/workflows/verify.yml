@@ -1,0 +1,37 @@
+# Dissertatsiya natijalarini GitHub serverlarida mustaqil tekshirish: python verify.py
+name: verify
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: "Windows, PyTorch 2.5.1", os: windows-latest, python: "3.12", packages: "torch==2.5.1 numpy==2.2.4"}
+          - {name: "Linux, PyTorch 2.5.1", os: ubuntu-latest, python: "3.12", packages: "torch==2.5.1 numpy==2.2.4"}
+          - {name: "macOS, PyTorch 2.5.1", os: macos-latest, python: "3.12", packages: "torch==2.5.1 numpy==2.2.4"}
+          - {name: "Linux, latest PyTorch", os: ubuntu-latest, python: "3.14", packages: "torch numpy"}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: pip install ${{ matrix.packages }} --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+      - name: Verify
+        run: python verify.py
+      - name: Summary
+        if: always()
+        shell: bash
+        run: cat check/jadvallar.md >> "$GITHUB_STEP_SUMMARY" || true

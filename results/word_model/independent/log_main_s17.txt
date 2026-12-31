@@ -1,0 +1,14 @@
+1-model, independent, main_s17, variant main
+o'qitish misollari 25574 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.4018, dev aniqlik 89.76 (32 s)
+davr  2: loss 0.1873, dev aniqlik 91.87 (72 s)
+davr  3: loss 0.1213, dev aniqlik 92.77 (170 s)
+davr  4: loss 0.0889, dev aniqlik 91.87 (240 s)
+davr  5: loss 0.0694, dev aniqlik 91.57 (319 s)
+davr  6: loss 0.0601, dev aniqlik 93.67 (365 s)
+davr  7: loss 0.0517, dev aniqlik 92.17 (414 s)
+davr  8: loss 0.0447, dev aniqlik 93.07 (459 s)
+davr  9: loss 0.0420, dev aniqlik 93.67 (504 s)
+davr 10: loss 0.0402, dev aniqlik 92.17 (547 s)
+davr 11: loss 0.0383, dev aniqlik 92.47 (588 s)
+davr 12: loss 0.0372, dev aniqlik 93.98 (612 s)

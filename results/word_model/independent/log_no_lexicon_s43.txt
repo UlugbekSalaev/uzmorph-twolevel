@@ -1,0 +1,14 @@
+1-model, independent, no_lexicon_s43, variant no_lexicon
+o'qitish misollari 25584 (sintetik 10749, real 2989 x 5), dev 332
+davr  1: loss 0.4324, dev aniqlik 86.75 (87 s)
+davr  2: loss 0.2215, dev aniqlik 89.76 (177 s)
+davr  3: loss 0.1531, dev aniqlik 90.66 (249 s)
+davr  4: loss 0.1142, dev aniqlik 90.66 (317 s)
+davr  5: loss 0.0936, dev aniqlik 89.76 (362 s)
+davr  6: loss 0.0748, dev aniqlik 89.76 (390 s)
+davr  7: loss 0.0617, dev aniqlik 88.55 (583 s)
+davr  8: loss 0.0585, dev aniqlik 90.36 (680 s)
+davr  9: loss 0.0526, dev aniqlik 88.86 (707 s)
+davr 10: loss 0.0504, dev aniqlik 89.16 (737 s)
+davr 11: loss 0.0434, dev aniqlik 89.16 (765 s)
+davr 12: loss 0.0416, dev aniqlik 88.25 (791 s)

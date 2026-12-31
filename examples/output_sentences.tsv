@@ -1,0 +1,64 @@
+# 1. Bolalar maktabga ketishdi.
+1	Bolalar	bola	NOUN	Case=Nom|Number=Plur
+2	maktabga	maktab	NOUN	Case=Dat|Number=Sing
+3	ketishdi	ket	VERB	Number=Plur|Person=3|Tense=Past|Mood=Ind|VerbForm=Fin
+4	.	.	PUNCT	_
+
+# 2. Kitoblarimizdan birini do‘stingizga bering.
+1	Kitoblarimizdan	kitob	NOUN	Case=Abl|Number=Plur
+2	birini	bir	NOUN	Case=Acc|Number=Sing
+3	do‘stingizga	do'st	NOUN	Case=Dat|Number=Sing
+4	bering	ber	VERB	Number=Sing|Person=2|Mood=Imp|VerbForm=Fin
+5	.	.	PUNCT	_
+
+# 3. Uning yuragi tez urayotgan edi.
+1	Uning	u	PRON	Case=Gen|Number=Sing|Person=3|Poss=Yes|PronType=Prs
+2	yuragi	yurak	NOUN	Case=Nom|Number=Sing
+3	tez	tez	ADV	_
+4	urayotgan	ur	VERB	VerbForm=Part
+5	edi	edi	AUX	Tense=Past
+6	.	.	PUNCT	_
+
+# 4. Bog‘dan olma olma, ular hali pishmagan.
+1	Bog‘dan	bog'	NOUN	Case=Abl|Number=Sing
+2	olma	olma	NOUN	Case=Nom|Number=Sing
+3	olma	olma	NOUN	Case=Nom|Number=Sing
+4	,	,	PUNCT	_
+5	ular	u	PRON	Case=Nom|Number=Plur|Person=3|PronType=Prs
+6	hali	hali	ADV	_
+7	pishmagan	pi	VERB	VerbForm=Part|Voice=Pass|Polarity=Neg
+8	.	.	PUNCT	_
+
+# 5. O‘qituvchilarga yangi darsliklar tarqatildi.
+1	O‘qituvchilarga	o'qituvchi	NOUN	Case=Dat|Number=Plur
+2	yangi	yangi	ADJ	_
+3	darsliklar	darslik	NOUN	Case=Nom|Number=Plur
+4	tarqatildi	tarqat	VERB	Tense=Past|Mood=Ind|VerbForm=Fin|Voice=Pass
+5	.	.	PUNCT	_
+
+# 6. Burni qonagan bolani shifokorga olib borishdi.
+1	Burni	burun	NOUN	Case=Nom|Number=Sing
+2	qonagan	qona	VERB	VerbForm=Part
+3	bolani	bola	NOUN	Case=Acc|Number=Sing
+4	shifokorga	shifokor	NOUN	Case=Dat|Number=Sing
+5	olib	ol	VERB	VerbForm=Conv
+6	borishdi	bor	VERB	Number=Plur|Person=3|Tense=Past|Mood=Ind|VerbForm=Fin
+7	.	.	PUNCT	_
+
+# 7. Toshkentda yangi metro bekatlari qurilmoqda.
+1	Toshkentda	toshkent	PROPN	Case=Loc|Number=Sing
+2	yangi	yangi	ADJ	_
+3	metro	metro	NOUN	Case=Nom|Number=Sing
+4	bekatlari	bekat	NOUN	Case=Nom|Number=Plur
+5	qurilmoqda	qur	VERB	Tense=Pres|Mood=Ind|VerbForm=Fin|Voice=Pass|Aspect=Prog
+6	.	.	PUNCT	_
+
+# 8. Men ertaga kutubxonaga borib, kitob o‘qiyman.
+1	Men	men	PRON	Case=Nom|Number=Sing|Person=1|PronType=Prs
+2	ertaga	erta	NOUN	Case=Dat|Number=Sing
+3	kutubxonaga	kutubxona	NOUN	Case=Dat|Number=Sing
+4	borib	bor	VERB	VerbForm=Conv
+5	,	,	PUNCT	_
+6	kitob	kitob	NOUN	Case=Nom|Number=Sing
+7	o‘qiyman	o'qi	VERB	Number=Sing|Person=1|Tense=Pres|Mood=Ind|VerbForm=Fin|Polarity=Neg
+8	.	.	PUNCT	_

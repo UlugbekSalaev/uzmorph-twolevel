@@ -1,0 +1,18 @@
+2-model, qism 3, variant no_word_model
+nomzodlar 3 s da tuzildi; o'qitish so'zlarining 87.1% ida to'g'ri tahlil nomzodlar orasida; parametrlar 940992
+davr  0 (so'z darajasidagi qaror): dev strict 74.08
+davr  1: loss 25.90, dev strict 77.39 (7 s)
+davr  2: loss 23.01, dev strict 75.37 (7 s)
+davr  3: loss 21.89, dev strict 77.02 (7 s)
+davr  4: loss 21.73, dev strict 75.37 (13 s)
+davr  5: loss 22.42, dev strict 77.94 (9 s)
+davr  6: loss 20.45, dev strict 77.94 (8 s)
+davr  7: loss 19.50, dev strict 79.23 (7 s)
+davr  8: loss 19.23, dev strict 77.57 (7 s)
+davr  9: loss 18.50, dev strict 76.47 (7 s)
+davr 10: loss 18.45, dev strict 77.57 (7 s)
+davr 11: loss 17.01, dev strict 78.31 (7 s)
+davr 12: loss 17.73, dev strict 78.49 (7 s)
+davr 13: loss 16.32, dev strict 78.49 (6 s)
+davr 14: loss 16.26, dev strict 77.21 (7 s)
+davr 15: loss 15.26, dev strict 77.21 (7 s)

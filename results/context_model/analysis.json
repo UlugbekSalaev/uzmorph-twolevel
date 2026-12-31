@@ -1,0 +1,45 @@
+{
+ "per_fold": [
+  {
+   "fold": 0,
+   "test_unknown": 45.84221748400853,
+   "train_unknown_jackknife": 49.0766760337214,
+   "oracle_train": 87.95664391810517,
+   "oracle_test": 90.4051172707889
+  },
+  {
+   "fold": 1,
+   "test_unknown": 47.372372372372375,
+   "train_unknown_jackknife": 48.93069306930693,
+   "oracle_train": 88.81188118811882,
+   "oracle_test": 88.96396396396396
+  },
+  {
+   "fold": 2,
+   "test_unknown": 47.11743772241993,
+   "train_unknown_jackknife": 48.715334420880914,
+   "oracle_train": 88.68270799347471,
+   "oracle_test": 89.8220640569395
+  },
+  {
+   "fold": 3,
+   "test_unknown": 46.25267665952891,
+   "train_unknown_jackknife": 49.53290008123477,
+   "oracle_train": 89.43948009748172,
+   "oracle_test": 86.00999286224126
+  },
+  {
+   "fold": 4,
+   "test_unknown": 44.48640483383686,
+   "train_unknown_jackknife": 49.558587479935795,
+   "oracle_train": 89.1051364365971,
+   "oracle_test": 89.12386706948641
+  }
+ ],
+ "mean": {
+  "test_unknown": 46.214221814433316,
+  "train_unknown_jackknife": 49.16283821701596,
+  "oracle_train": 88.79916992675551,
+  "oracle_test": 88.865001044684
+ }
+}
