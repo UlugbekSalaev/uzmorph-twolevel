@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-The modules in gated_model/model2/ are taken from uzmorph-net
-(https://github.com/UlugbekSalaev/uzmorph-net), distributed under the same MIT
-license, Copyright (c) 2026 Ozod Yusupov, Ulugbek Salaev, Abdusattor Babayarov,
-Sherzod Kholikulov.
-
-The data files are distributed under the licenses of their sources, see
-DATA_LICENSES.md.
