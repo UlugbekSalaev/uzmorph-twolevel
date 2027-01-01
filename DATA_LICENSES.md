@@ -11,6 +11,6 @@
 | `data/nstemmer/output.txt` | NStemmer modelining o‘qitish to‘plami | GPL-3.0 ([UzStemmerFNN](https://github.com/UlugbekSalaev/UzStemmerFNN) repozitoriysidagi `dataset.txt`, ikki qatori farq qiladi) |
 | `data/splits.json` | shu paket (UT va TueCL gaplarining tartib raqamlari) | MIT |
 | `gated_model/data/folds.json` | UD Uzbek-UT va UD Uzbek-TueCL gaplari, kross-validatsiya qismlari bo‘yicha | CC BY-SA 4.0 |
-| `gated_model/data/silver_sentences.json`, `silver_old.json`, `silver_new_f<k>.json` | [uzmorph-net](https://github.com/UlugbekSalaev/uzmorph-net) paketining avtomatik annotatsiyali to‘plami; `silver_new` — shu gaplarning M1 asosidagi annotatsiyasi | annotatsiya: MIT; gaplar matniga bo‘lgan huquq manbalarida qoladi, ular faqat tajribalarni takrorlash uchun berilgan |
+| `gated_model/data/silver_sentences.json`, `silver_old.json`, `silver_new_f<k>.json` | [uzmorph-net](https://github.com/UlugbekSalaev/uzmorph-net) paketining avtomatik annotatsiyali to‘plami; `silver_new` fayllarida shu gaplarning M1 asosidagi annotatsiyasi | annotatsiya: MIT; gaplar matniga bo‘lgan huquq manbalarida qoladi, ular faqat tajribalarni takrorlash uchun berilgan |
 
 `gated_model/model2/` papkasidagi modullar [uzmorph-net](https://github.com/UlugbekSalaev/uzmorph-net) paketidan olingan: MIT, © 2026 Ozod Yusupov, Ulugbek Salaev, Abdusattor Babayarov, Sherzod Kholikulov.

@@ -21,7 +21,7 @@ Asosiy papkadagi `python verify.py` to‘liq modelni ham tekshiradi. Faqat shu m
 python gated_model/check_checkpoints.py
 ```
 
-`checkpoints/model_full_f<k>.pt` — to‘liq modelning 5 ta qism uchun o‘qitilgan parametrlari. Qolgan variantlarning parametrlari saqlanmagan, `results/m2/` da ularning har bir token uchun bashoratlari berilgan, 3.8-jadvaldagi ko‘rsatkichlar shu bashoratlardan hisoblanadi.
+`checkpoints/model_full_f<k>.pt` fayllarida to‘liq modelning 5 ta qism uchun o‘qitilgan parametrlari saqlangan. Qolgan variantlarning parametrlari saqlanmagan, `results/m2/` da ularning har bir token uchun bashoratlari berilgan, 3.8-jadvaldagi ko‘rsatkichlar shu bashoratlardan hisoblanadi.
 
 ## Qayta o‘qitish
 

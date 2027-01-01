@@ -81,7 +81,7 @@ Asosiy natijalar (etalon to‘plam, 5 qismli kross-validatsiya, 6869 token, %):
 | M1+T (kontekstsiz) | 69,37 | 71,64 | 93,33 |
 | Darvozali model, cheklovli dekodlash bilan | 64,90 | 76,62 | 47,58 |
 
-M1 ning mustaqil test to‘plamlaridagi lemma aniqligi: UT — 89,37 ± 0,33%, TueCL — 91,16 ± 1,17%, UzUDT — 88,02 ± 0,80% (beshta urug‘ bo‘yicha o‘rtacha ± standart chetlanish).
+M1 ning mustaqil test to‘plamlaridagi lemma aniqligi: UT 89,37 ± 0,33%, TueCL 91,16 ± 1,17%, UzUDT 88,02 ± 0,80% (beshta urug‘ bo‘yicha o‘rtacha ± standart chetlanish).
 
 ## 2. Modeldan foydalanish
 
@@ -118,7 +118,7 @@ demo.py              gapni tahlil qilish
 uzmorph_twolevel/    modellar kodi
 models/              o‘qitilgan modellar: word_model/ (M1), context_model/ (M2), final/ (yakuniy)
 data/                ma’lumotlar to‘plamlari, suffikslar zanjirlari jadvali, lug‘at, kross-validatsiya qismlari
-results/             saqlangan bashoratlar, ko‘rsatkichlar (results/NATIJALAR.md — barcha jadvallar) va
+results/             saqlangan bashoratlar, ko‘rsatkichlar (barcha jadvallar results/NATIJALAR.md da) va
                      o‘qitish jurnallari (ularda M1 “1-model”, M2 “2-model” deb yozilgan)
 expected/            dissertatsiya jadvallarida yozilgan qiymatlar
 scripts/             o‘qitish, baholash va hisobot dasturlari
